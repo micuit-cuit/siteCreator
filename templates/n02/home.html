@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>{{$PAGE_TITLE}}</title>
+</head>
+<body>
+    <div class="header" style="background-image: url('{{$HEADER_IMAGE}}')">
+        <div class="headerTop">
+            <img src="{{$LOGO}}" alt="logo" class="logo">
+            <h1 class="title">{{$TITLE}}</h1>
+        </div>
+        <div class="menu">
+            {{$MENU}}
+            <h3 class="messageMenu">{{$MENU_MESSAGE}}</h3>
+        </div>
+    </div>
+    <div class="content">
+        <div class="main">
+            <div class="title">
+                <img src="{{$LOGO}}" alt="logo" class="logoTitle">
+                <h4 class="titleBoddy">{{$CONTENT_TITLE}}</h4>
+            </div>
+            {{$CONTENT}}
+
+        </div>
+        <div class="card">
+            <h3>{{$CARD_TITLE}}</h3>
+            <img src="{{$CARD_IMAGE}}" alt="{{$CARD_IMAGE_ALT}}">
+            {{$CARD_DESCRIPTION}}
+        </div>
+    </div>
+    <br>
+    <div class="bar"></div>
+    <div class="socialMedia">
+        {{$SOCIAL_LINKS}}
+    </div>
+
+</body>
+</html>
+

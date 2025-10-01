@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>{{$PAGE_TITLE}}</title>
+</head>
+
+<body>
+    <div class="header" style="background-image: url('{{$HEADER_IMAGE}}')">
+        <div class="headerTop">
+            <img src="{{$LOGO}}" alt="logo" class="logo">
+            <h1 class="title">{{$TITLE}}</h1>
+        </div>
+        <div class="menu">
+            {{$MENU}}
+            <h3 class="messageMenu">{{$MENU_MESSAGE}}</h3>
+        </div>
+    </div>
+    {{$CONTENT}}
+    <div class="navigationButtonsMenu">
+        {{$NAVIGATION_BUTTONS}}
+    </div>
+    <script>
+    let content = document.getElementsByClassName("content");
+    let button = document.getElementsByClassName("navigationButtons");
+
+    for (let i = 0; i < content.length; i++) {
+        content[i].style.display = "none";
+
+        button[i].onclick = () => {
+            // cacher tous les contenus
+            for (let el of content) {
+                el.style.display = "none";
+            }
+            for (let el of button) {
+                el.classList.remove("active");
+            }
+            //lit la propriéter for
+            // afficher le contenu correspondant à l’ID du bouton
+            let target = document.getElementById(button[i].getAttribute("for"));
+            if (target) target.style.display = "block";
+            button[i].classList.add("active");
+        };
+    }
+
+    // affiche le 1er
+    if (content.length > 0) {
+        content[0].style.display = "block";
+        button[0].classList.add("active")
+    }
+
+    </script>   
+    <br>
+    <div class="bar"></div>
+    <div class="socialMedia">
+        {{$SOCIAL_LINKS}}
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+:root{
+    --bagroundColor: #FFFFC1;
+    --bagroundColor-2 : orange;
+    --textColor: white;
+    --boxShadow: 0 5px 5px black;
+    --accentColor: red;
+}
+body{
+    background-color: var(--bagroundColor);
+    height: 100%;
+    margin: 0;
+    padding: 50px;
+    font-family: 'Ubuntu', sans-serif;
+    box-sizing: border-box;
+}
+.header{
+    background-image: url('');
+    height: 300px;
+    border-radius: 32px 32px 0 0;
+    color: var(--textColor);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.content{
+    position: relative;
+    display: flex;
+    padding-top: 50px;
+        justify-content: space-between;
+}
+.main{
+    width: calc(70% + 100px);
+}
+.card{
+    background-color: var(--bagroundColor-2);
+    color: var(--bagroundColor);
+    padding: 5px;
+    width: 20%;
+    border-radius: 8px;
+    box-shadow: var(--boxShadow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card h3, .card p{
+    text-align: left;
+    width: calc(20vw - 20px);
+}
+.card img{
+    border: black 2px solid;
+    max-width: calc(20vw - 20px);
+}
+.headerTop{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.headerTop img{
+    height: calc(300px - 40px - 60px);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 5px 40px;
+}
+
+
+
+.menu{
+    background-color: var(--bagroundColor-2);
+    box-shadow: var(--boxShadow);
+    display: flex;
+    height: 50px;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.menu a{
+    color: var(--textColor);
+    text-decoration: none;
+    height: 30px;
+    padding: 10px;
+    position: relative;
+    display: inline-block;
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    text-transform: uppercase;
+}
+.menu a:hover{
+    background-color: var(--accentColor);
+    color: var(--bagroundColor);
+}
+.menu a.active{
+    background-color: var(--accentColor);
+    color: var(--bagroundColor);
+}
+.menu h3{
+    color: var(--textColor);
+    margin: 0;
+    padding: 0 20px;
+}
+.title{
+    display: flex;
+    align-items: center;
+}
+.title img{
+    height: 20px;
+}
+
+
+.logo, .logoTitle{
+    height: 50px;
+    padding: 5px;
+}
+
+.bar{
+    height: 5px;
+    background-color: var(--bagroundColor-2);
+    box-shadow: var(--boxShadow);
+}
+.socialMedia{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+.socialMedia img{
+    height: 30px;
+}
+.socialMedia p{
+    margin: 0;
+}
+
+
+.navigationButtonsMenu{
+    display: flex;
+    background-color: var(--bagroundColor-2);
+    justify-content: center;
+}
+
+.navigationButtons {
+    padding: 10px;
+}
+.navigationButtons.active ,.navigationButtons:hover{
+    background-color: var(--accentColor);
+}
