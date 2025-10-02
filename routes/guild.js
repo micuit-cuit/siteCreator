@@ -75,7 +75,10 @@ router.get(["/:discordId", "/:discordId/{*splat}"], (req, res, next) => { //midd
 
 router.get(["/:discordId", "/:discordId/{*splat}"], (req, res, next) => { //middleware pour gérer le cache
     //cache ici
-    if (process.env.SERVER_CACHE_ACTIVE != "true") {
+    if (
+        process.env.SERVER_CACHE_ACTIVE != "true" ||
+        req.query.nocache === "true"
+    ) {
         next();
         return;
     }

@@ -9,12 +9,12 @@ router.get('/', (req, res) => {
 });
 router.get('/status', (req, res) => {
     res.json({ status: 'ok', timestamp: new Date().toISOString() });
-});
+});/*
 router.get('/siteList', (req, res) => {
     //crée une liste des guilds du bot sous forme html avec des liens vers /:id
     const guilds = client.guilds.cache.map(guild => {
         return `<li><a href="/${guild.id}">${guild.name}</a></li>`;
     }).join('');
     res.send(`<ul>${guilds}</ul>`);
-});
+});*/
 module.exports = router;
